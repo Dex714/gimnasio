@@ -1,0 +1,11 @@
+"""Nombres de grupo (tags) de OpenAPI. El portal /docs agrupa los endpoints por estos nombres."""
+
+AUTH = "Autenticación y Catálogos"
+CLIENTES = "PostgreSQL · Clientes"
+EMPLEADOS = "PostgreSQL · Empleados"
+MEMBRESIAS = "PostgreSQL · Planes, Membresías y Pagos"
+INVENTARIO = "PostgreSQL · Inventario y Ventas"
+CLASES = "PostgreSQL · Clases"
+EQUIPOS = "PostgreSQL · Áreas, Equipos y Mantenimientos"
+MONGO = "MongoDB · Ejercicios, Rutinas y Asistencias"
+SISTEMA = "Sistema"
